@@ -5,7 +5,7 @@ int main(){
     // printf("%d\n",a-b);
     // printf("%d\n",a*b);
     // printf("%d\n",a/b);
-    // printf("%d\n",a%b);
+    // printf("%d\n",a%b);      
     // printf("%d\n",a<b);
     // printf("%d\n",a>b);
     // printf("%d\n",a==10 && a>25);
