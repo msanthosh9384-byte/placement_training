@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main()
+{
+    int a = 9;
+    (a % 2 == 0) ? printf("even") : printf("odd\n");
+    // | ^ << >>
+    int b = 30;
+    int d = 89;
+    int e = 234;
+    printf("%d\n", b & d);
+    printf("%d\n", b | d);
+    printf("%d\n", b ^ d);
+    printf("%d\n", e << 3);
+    int f = 120;
+    printf("%d\n", f >> 2);
+}
